@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterWcfSolution", "CharacterWcfSolution\CharacterWcfSolution.csproj", "{327249B6-11DF-40D5-A39C-00276E4D4737}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterData", "CharacterData\CharacterData.csproj", "{9230B6D3-CDF0-4C53-8C42-8762DF013B03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterWcfService", "CharacterWcfService\CharacterWcfService.csproj", "{C212276E-FDA7-44E5-A2FE-6D5324F61930}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterWcfHost", "CharacterWcfHost\CharacterWcfHost.csproj", "{ED9D3FAE-0C2E-4ADE-8B50-DF5CD3B16DB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharacterWinClient", "CharacterWinClient\CharacterWinClient.csproj", "{51816629-67BE-43B3-9235-E609F4D303B5}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C212276E-FDA7-44E5-A2FE-6D5324F61930} = {C212276E-FDA7-44E5-A2FE-6D5324F61930}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{327249B6-11DF-40D5-A39C-00276E4D4737}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{327249B6-11DF-40D5-A39C-00276E4D4737}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{327249B6-11DF-40D5-A39C-00276E4D4737}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{327249B6-11DF-40D5-A39C-00276E4D4737}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9230B6D3-CDF0-4C53-8C42-8762DF013B03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9230B6D3-CDF0-4C53-8C42-8762DF013B03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9230B6D3-CDF0-4C53-8C42-8762DF013B03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9230B6D3-CDF0-4C53-8C42-8762DF013B03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C212276E-FDA7-44E5-A2FE-6D5324F61930}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C212276E-FDA7-44E5-A2FE-6D5324F61930}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C212276E-FDA7-44E5-A2FE-6D5324F61930}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C212276E-FDA7-44E5-A2FE-6D5324F61930}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED9D3FAE-0C2E-4ADE-8B50-DF5CD3B16DB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED9D3FAE-0C2E-4ADE-8B50-DF5CD3B16DB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED9D3FAE-0C2E-4ADE-8B50-DF5CD3B16DB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED9D3FAE-0C2E-4ADE-8B50-DF5CD3B16DB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51816629-67BE-43B3-9235-E609F4D303B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51816629-67BE-43B3-9235-E609F4D303B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51816629-67BE-43B3-9235-E609F4D303B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51816629-67BE-43B3-9235-E609F4D303B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
